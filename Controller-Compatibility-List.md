@@ -13,6 +13,7 @@ A list of working controllers used with OpenZwave:
 | Sigma Designs UZB Stick | USB | 100000 |
 
 A list of **non-working** controllers tried with OpenZwave:
+
 | **Manufacture** | **Connection Type** | **Speed reported** | **Comment** |
 |:----------------|:--------------------|:-------------------|:------------|
 | Intermatic HA22 | USB | 9600 |
