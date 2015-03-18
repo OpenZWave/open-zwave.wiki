@@ -14,4 +14,4 @@ The following is a list of Language Wrappers for OZW:
   * [py-openzwave-extension](http://code.google.com/p/py-openzwave-extension/)
   * [Thrift4OZW](https://github.com/ekarak/Thrift4OZW) - An external interface to OpenZWave using Thrift & STOMP
   * https://www.npmjs.org/package/openzwave - NodeJS Wrapper
-  * https://github.com/nechry/python-openzwave - Python-OpenZwave
+  * https://github.com/bibi21000/python-openzwave. - Python-OpenZwave
