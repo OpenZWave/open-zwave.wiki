@@ -22,7 +22,7 @@ If you are looking for device manuals, please contact the manufacturer directly.
 |[Aeon Labs Smart Energy Switch](http://ozw.my-ho.st/Aeon/Engineering%20Spec%20-%20Aeon%20Labs%20Smart%20Energy%20Switch.pdf)|
 |[Aeon Labs Z-Stick S2](http://ozw.my-ho.st/Aeon/Engineering%20Spec%20-%20Aeon%20Labs%20Z-Stick%20S2.pdf)|
 |[Aeon Labs MultiSensor](http://ozw.my-ho.st/Aeon/Engineering%20Spec%20-%20Aeon%20Labs%20MultiSensor.pdf)|
-|[Aeon Labs Heavy Duty Door Window Sensor](http://ozw.my-ho.st/Aeon/Engineering%20Spec%20-%20Aeon%20Labs%20Heavy%20Duty%20Smart%20Switch%20Gen5%20V3.25.pdf)|
+|[Aeon Labs Heavy Duty Switch Gen5](http://ozw.my-ho.st/Aeon/Engineering%20Spec%20-%20Aeon%20Labs%20Heavy%20Duty%20Smart%20Switch%20Gen5%20V3.25.pdf)|
 |[Aeon Labs Key Fob Gen5](http://ozw.my-ho.st/Aeon/Engineering%20Spec%20-%20Aeon%20Labs%20Key%20Fob%20Gen5%20-%20V1.03.pdf)|
 |[Aeon Labs MultiSensor Gen5](http://ozw.my-ho.st/Aeon/Engineering%20Spec%20-%20Aeon%20Labs%20MultiSensor%20Gen5%20V1.02.pdf)|
 |[Aeon Labs Panic Button](http://ozw.my-ho.st/Aeon/Engineering%20Spec%20-%20Aeon%20Labs%20Panic%20Button%20V1.12.pdf)|
