@@ -5,6 +5,7 @@ This section contains links to technical documents from manufacturers that suppo
 If you are looking for device manuals, please contact the manufacturer directly.
 
 ## Aeon Labs ##
+|Document|
 |[Aeon Labs Door Window Sensor (2nd Edition)](http://OZW.my-ho.st/Aeon/Engineering%20Spec%20-%20Aeon%20Labs%20Door%20Window%20Sensor%20%282nd%20Edition%29%28SW_1_17%29.pdf)|
 |:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |[Aeon Labs Door Window Sensor](http://ozw.my-ho.st/Aeon/Engineering%20Spec%20-%20Aeon%20Labs%20Door%20Window%20Sensor.pdf)|
@@ -21,7 +22,15 @@ If you are looking for device manuals, please contact the manufacturer directly.
 |[Aeon Labs Smart Energy Switch](http://ozw.my-ho.st/Aeon/Engineering%20Spec%20-%20Aeon%20Labs%20Smart%20Energy%20Switch.pdf)|
 |[Aeon Labs Z-Stick S2](http://ozw.my-ho.st/Aeon/Engineering%20Spec%20-%20Aeon%20Labs%20Z-Stick%20S2.pdf)|
 |[Aeon Labs MultiSensor](http://ozw.my-ho.st/Aeon/Engineering%20Spec%20-%20Aeon%20Labs%20MultiSensor.pdf)|
-
+|[Aeon Labs Heavy Duty Door Window Sensor](http://ozw.my-ho.st/Aeon/Engineering%20Spec%20-%20Aeon%20Labs%20Heavy%20Duty%20Smart%20Switch%20Gen5%20V3.25.pdf)|
+|[Aeon Labs Key Fob Gen5](http://ozw.my-ho.st/Aeon/Engineering%20Spec%20-%20Aeon%20Labs%20Key%20Fob%20Gen5%20-%20V1.03.pdf)|
+|[Aeon Labs MultiSensor Gen5](http://ozw.my-ho.st/Aeon/Engineering%20Spec%20-%20Aeon%20Labs%20MultiSensor%20Gen5%20V1.02.pdf)|
+|[Aeon Labs Panic Button](http://ozw.my-ho.st/Aeon/Engineering%20Spec%20-%20Aeon%20Labs%20Panic%20Button%20V1.12.pdf)|
+|[Aeon Labs Range Extender](http://ozw.my-ho.st/Aeon/Engineering%20Spec%20-%20Aeon%20Labs%20Range%20Extender.pdf)|
+|[Aeon Labs Recessed Door Sensor Gen5](http://ozw.my-ho.st/Aeon/Engineering%20Spec%20-%20Aeon%20Labs%20Recessed%20Door%20Sensor%20Gen5%20V1.13.pdf)|
+|[Aeon Labs Siren Gen5](http://ozw.my-ho.st/Aeon/Engineering%20Spec%20-%20Aeon%20Labs%20Siren%20Gen5%20V3.24.pdf)|
+|[Aeon Labs Smart Switch Gen5](http://ozw.my-ho.st/Aeon/Engineering%20Spec%20-%20Aeon%20Labs%20Smart%20Switch%20Gen5_V3.25.pdf)|
+|[Aeon Labs Water Sensor](http://ozw.my-ho.st/Aeon/Engineering%20Spec%20-%20Aeon%20Labs%20Water%20Sensor%20V1.02.pdf)|
 ## Eurotronic ##
 |[Stellaz - Wall Radiator Thermostat Valve Control](http://ozw.my-ho.st/Eurotronic/Eurotronic_Stella_Z.pdf)|
 |:---------------------------------------------------------------------------------------------------------|
