@@ -5,6 +5,7 @@ This section contains links to technical documents from manufacturers that suppo
 If you are looking for device manuals, please contact the manufacturer directly.
 
 ## Aeon Labs ##
+
 |Document|
 |:-------|
 |[Aeon Labs Door Window Sensor (2nd Edition)](http://OZW.my-ho.st/Aeon/Engineering%20Spec%20-%20Aeon%20Labs%20Door%20Window%20Sensor%20%282nd%20Edition%29%28SW_1_17%29.pdf)|
@@ -31,19 +32,32 @@ If you are looking for device manuals, please contact the manufacturer directly.
 |[Aeon Labs Siren Gen5](http://ozw.my-ho.st/Aeon/Engineering%20Spec%20-%20Aeon%20Labs%20Siren%20Gen5%20V3.24.pdf)|
 |[Aeon Labs Smart Switch Gen5](http://ozw.my-ho.st/Aeon/Engineering%20Spec%20-%20Aeon%20Labs%20Smart%20Switch%20Gen5_V3.25.pdf)|
 |[Aeon Labs Water Sensor](http://ozw.my-ho.st/Aeon/Engineering%20Spec%20-%20Aeon%20Labs%20Water%20Sensor%20V1.02.pdf)|
+
+## Dragon Tech ##
+
+|Document|
+|:-------|
+|[DragonTech - WD-100 In Wall Dimmer](http://ozw.my-ho.st/DragonTech/dragontech-wd100.pdf)|
+
 ## Eurotronic ##
+
+|Document|
+|:-------|
 |[Stellaz - Wall Radiator Thermostat Valve Control](http://ozw.my-ho.st/Eurotronic/Eurotronic_Stella_Z.pdf)|
-|:---------------------------------------------------------------------------------------------------------|
 
 ## Yale ( Assa Abloy) ##
+
+|Document|
+|:-------|
 |[Yale ZWave Developer Guide](http://ozw.my-ho.st/Yale/Yale%20ZWave%20Developer%20Guide.pdf)|
-|:------------------------------------------------------------------------------------------|
 
 # Other Sites #
-The following sites also contain various technical details about zwave devices that you might find usefull.
+The following sites also contain various technical details about zwave devices that you might find useful.
 
+|Site|
+|:---|
 |[Pepper 1 Zwave Device Database](http://www.pepper1.net/zwavedb/)|
-|:----------------------------------------------------------------|
+|[Z-Wave Alliance Product Database](http://products.z-wavealliance.org/)|
 
 # Contributing #
 
@@ -52,4 +66,4 @@ If you have any technical documents for a Zwave device not listed above, please 
 Thanks to the Following for Contributing the above documents:
 
 **Fred**
-
+**stevejbauer**
