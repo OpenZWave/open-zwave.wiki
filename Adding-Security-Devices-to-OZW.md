@@ -36,18 +36,18 @@ You must choose a 16 byte value as your network key. This will be the master key
 ```
   <!-- <Option name="NetworkKey" value="0x01, 0x02, 0x03, 0x04, 0x05, 0x06, 0x07, 0x08, 0x09, 0x0A, 0x0B, 0x0C, 0x0D, 0x0E, 0x0F 0x10" /> -->
 ```
-> Uncomment it looks like this:
+ Uncomment it looks like this:
 ```
    <Option name="NetworkKey" value="0x01, 0x02, 0x03, 0x04, 0x05, 0x06, 0x07, 0x08, 0x09, 0x0A, 0x0B, 0x0C, 0x0D, 0x0E, 0x0F, 0x10" />
 ```
-> And now replace the values 0x01 to 0x10 with your own Network Key. Each Individual value can be anywhere from 0x00 to 0xFF. You **MUST** ensure that there are exactly 16 entries, separated by comma's otherwise OZW will not start-up correctly
+ And now replace the values 0x01 to 0x10 with your own Network Key. Each Individual value can be anywhere from 0x00 to 0xFF. You **MUST** ensure that there are exactly 16 entries, separated by comma's otherwise OZW will not start-up correctly
 
-> Save the file and move onto the next step.
+ Save the file and move onto the next step.
 
 ## Starting the Inclusion Process ##
   1. Start up your application and let it run through the discovery process of OZW. You should not proceed to the next step till at least all the awake devices are discovered. In OZW Control Panel, this is indicated by the Status Column showing "Ready" for each **awake** device. (you can should be able to complete the process with sleeping devices but if they wake up during the inclusion of the Secure Device, you might have to restart the inclusion process again if its causes timeouts - See the [TroubleShooting](TroubleShooting.md) Section for more info.
 
-> if your Application does not present the status of each device, watching the OZW Log file for the following message will let you know when to continue:
+ if your Application does not present the status of each device, watching the OZW Log file for the following message will let you know when to continue:
 ```
 Notification: Awake Nodes Queried
 ```
@@ -97,7 +97,7 @@ Node query processing complete except for sleeping nodes.
 2014-06-09 22:59:04.724 contrlr, ADD_NODE_STATUS_DONE
 ```
 
-> This indicates that the Controller has at least discovered your device and is starting the Secure Inclusion Mode. If you do not get this (Particularly the "Adding Node ID XX" message), then it means that the Controller cannot reach your device. Try moving Closer and retrying this step.
+ This indicates that the Controller has at least discovered your device and is starting the Secure Inclusion Mode. If you do not get this (Particularly the "Adding Node ID XX" message), then it means that the Controller cannot reach your device. Try moving Closer and retrying this step.
   1. A Lot of Log Messages will now scroll by. If all things go well, you should see the Status Column of the Device (if your application shows it) pause for a while on "SecurityReport", and depending upon your device, also pause a while on "Session" and "Dynamic" phases. If things are not progressing, at least check if the following SecurityReport Message has been logged (Actual contents will differ depending upon device):
 ```
 2014-06-09 22:59:16.671 Node020,   Secured command classes for node 20:
@@ -115,7 +115,7 @@ Node query processing complete except for sleeping nodes.
 2014-06-09 22:59:16.672 Node020,     COMMAND_CLASS_NO_OPERATION (Unsecured)
 2014-06-09 22:59:16.672 Node020,     COMMAND_CLASS_SECURITY (Unsecured)
 ```
-> If your Log Does not include such a message, then check again for any messages prior to that about Timeouts or Retries, and if they exist, post a question to the OZW Google Groups Mailing list attaching your log file and details of what device you are trying to include, etc etc
+ If your Log Does not include such a message, then check again for any messages prior to that about Timeouts or Retries, and if they exist, post a question to the OZW Google Groups Mailing list attaching your log file and details of what device you are trying to include, etc etc
 
   1. Finally, If your Device Reaches the Ready Stage, then test that it works as advertised (eg, if its a lock, test that you can lock and unlock it via your application, and also test that manually locking/unlocking sends a update back)
 
