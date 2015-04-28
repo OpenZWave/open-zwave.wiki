@@ -19,9 +19,9 @@ An Example options.xml file is below
 
 The Various Options you can specify are:
 
-
-|UserPath|String|This is the directory location where various files created by the library are stored. Examples include the zwcfg_.xml and LogFiles_|
+|Option Name|Type|Description|
 |:-------|:-----|:---------------------------------------------------------------------------------------------------------------|
+|UserPath|String|This is the directory location where various files created by the library are stored. Examples include the zwcfg_.xml and LogFiles_|
 |ConfigPath|String|This is the directory where the device database resides|
 |Logging|Bool|Enable Logging in the Library or not.|
 |ConsoleOutput|Bool| Enable log output to stdout (or console)|
