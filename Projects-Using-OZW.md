@@ -1,6 +1,6 @@
 # Applications #
   * [ansible](https://github.com/ekarak/ansible) (via Thrift4OZW) - A home automation scripting framework for ruby
-  * [openzwave-control-panel](http://code.google.com/p/openzwave-control-panel/) - Web-based interface for managing and monitoring Z-Wave networks
+  * [openzwave-control-panel](https://github.com/OpenZWave/open-zwave-control-panel) - Web-based interface for managing and monitoring Z-Wave networks
   * [Open Source Automation](http://www.opensourceautomation.com) - Extensible automation platform (Windows only)
   * [zVirtualScenes](http://code.google.com/p/zvirtualscenes/) - A software scene controller for ZWave devices
   * [ago control](http://www.agocontrol.com) - An AMQP messaging based home automation suite. Also supports other protocols besides Z-Wave. Lightweight design to run on embedded systems like the Raspberry Pi.
@@ -12,6 +12,6 @@
 The following is a list of Language Wrappers for OZW:
   * [py-openzwave](http://projects.maartendamen.com/projects/pyopenzwave/) ([github](http://github.com/maartendamen/py-openzwave))
   * [py-openzwave-extension](http://code.google.com/p/py-openzwave-extension/)
-  * [Thrift4OZW](https://github.com/ekarak/Thrift4OZW) - An external interface to OpenZWave using Thrift & STOMP
+  * [Thrift4OZW](https://github.com/OpenZWave/Thrift4OZW) - An external interface to OpenZWave using Thrift & STOMP
   * https://www.npmjs.org/package/openzwave - NodeJS Wrapper
   * https://github.com/bibi21000/python-openzwave. - Python-OpenZwave
