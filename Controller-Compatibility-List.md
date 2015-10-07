@@ -6,6 +6,8 @@ A list of working controllers used with OpenZwave:
 | ACT ZCS101 | RS232 | 9600 |
 | Z-troller | RS232 | 9600 | Original version|
 | Aeon ZStick | USB | 40000 |
+| Aeon Z-Stick S2 | USB | ? |
+| Aeon Z-Stick Gen5 | USB | ? |
 | Seluxit ViaSens 100 | USB | ? |
 | Z-Wave.Me Z-Stick | USB | ? |
 | Z-Wave.Me RaZberry | USB | ? |
