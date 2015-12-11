@@ -229,7 +229,7 @@ An Example is below:
 ```
 1    <CommandClass id="133">
 2      <Associations num_groups="2">
-3        <Group index="1" max_associations="5" label="Door Sensor" auto="true"/>
+3        <Group index="1" max_associations="5" label="Door Sensor" />
 4        <Group index="2" max_associations="5" label="PIR Sensor" auto="true" />
 5      </Associations>
 6    </CommandClass>
@@ -243,9 +243,9 @@ An Example is below:
     * _index_ indicates the group number
     * _max`_`associations_ is the maximum number of Nodes that can be added to this group.
     * _label_ a friendly description of the Group
-    * _auto_ if the Controller Node should automatically be added to this group for reporting. Generally you should set this to true, unless another group that has auto set to true reports the same information.
+    * _auto_ if the Controller Node should automatically be added to this group for reporting. For Group 1, we default to true, so there is no need to add auto="true" for any Group1, for other Groups, you you should set this to true only if the group reports additional information that would not be present in Group1. 
 
- If the device had a Generic Group where all state changes are reported to, then you would set auto equal to true. If it had further groups where only specific events (that are already sent in the generic group) are reported, you should not set auto to true here, otherwise OZW will recieve 2 messages (one from each group) when a state change happens.
+ If the device had a Generic Group (that was not at position 1) where all state changes are reported to, then you would set auto equal to true. If it had further groups where only specific events (that are already sent in the generic group) are reported, you should not set auto to true here, otherwise OZW will recieve 2 messages (one from each group) when a state change happens.
 
 
 ### Fixing Device Incompatibilities/Bugs ###
