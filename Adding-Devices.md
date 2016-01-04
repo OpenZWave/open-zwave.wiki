@@ -272,7 +272,6 @@ An Example is below:
  2 Before submitting a pull request, please do the following:
   * run "make xmltest" from the top level directory to confirm you changes do not contain any syntax errors
   * run "make dist-update" from the top level directory if you had added any files
-  * Update the ChangeLog with a short description of the changes you have made.  
 
 3 if you had downloaded a copy of our stable/snapshot releases, then just create a new issue on our bug tracker, listing the Manufacturer, Product Type, Product ID, Product Name, and email any configuration file you had created to our mailing list
 
