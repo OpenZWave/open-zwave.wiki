@@ -9,7 +9,7 @@ We will try to answer common questions and issues here in this FAQ.
 
 In OZW we maintain a [Device\_Database](Device_Database.md) of all Devices that have been tested and work with OZW. Its possible your device is a new device we have not come across yet. Depending upon how conform-ant the device is to the Z-Wave Spec and how configurable it is, Adding the device to our database can be a simple one line change, to adding a complex xml file describing the devices configuration and quirks.
 
-For instructions on adding devices, please consult this [page](Adding_Devices.md)
+For instructions on adding devices, please consult this [page](Adding-Devices)
 
 ## I remove my ZWave USB Dongle and my PC starts using 100% CPU ##
 
