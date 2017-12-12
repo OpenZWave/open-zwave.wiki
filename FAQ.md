@@ -7,7 +7,7 @@ We will try to answer common questions and issues here in this FAQ.
 
 ## I have a Device that is "unknown" in OpenZWave ##
 
-In OZW we maintain a [Device\_Database](Device_Database.md) of all Devices that have been tested and work with OZW. Its possible your device is a new device we have not come across yet. Depending upon how conform-ant the device is to the Z-Wave Spec and how configurable it is, Adding the device to our database can be a simple one line change, to adding a complex xml file describing the devices configuration and quirks.
+In OZW we maintain a [Device\_Database](https://github.com/OpenZWave/open-zwave/blob/master/config/manufacturer_specific.xml) of all Devices that have been tested and work with OZW. Its possible your device is a new device we have not come across yet. Depending upon how conform-ant the device is to the Z-Wave Spec and how configurable it is, Adding the device to our database can be a simple one line change, to adding a complex xml file describing the devices configuration and quirks.
 
 For instructions on adding devices, please consult this [page](Adding-Devices)
 
