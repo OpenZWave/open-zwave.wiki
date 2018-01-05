@@ -23,9 +23,9 @@ This is the simplest instruction and basically requires you to obtain the Manufa
      ...
  </Manufacturer>
 ```
- If the manufacturer does not exist, please try to find the manufacturer ID. This can either be present in the device documentation, the [pepper1 database](http://www.pepper1.net/zwavedb/) or the zwcfg`_*`.xml config file.
+ If the manufacturer does not exist, please try to find the manufacturer ID. This can either be present in the device documentation, the [Z-Wave Alliance Product Database](http://products.z-wavealliance.org/) or the zwcfg`_*`.xml config file.
 
-  * **Product Type and Product ID** - This two numbers help identify the actual product. Again, this information can be found usually in the device manual, [pepper1 database](http://www.pepper1.net/zwavedb/), [Z-Wave Alliance Product Database](http://products.z-wavealliance.org/) and the zwcfg file.
+  * **Product Type and Product ID** - This two numbers help identify the actual product. Again, this information can be found usually in the device manual, [Z-Wave Alliance Product Database](http://products.z-wavealliance.org/) and the zwcfg file.
  A Basic Product Entry looks like this:
 ```
  <Product type="4349" id="3130" name="ZCS101 Serial Interface"/>
