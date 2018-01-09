@@ -13,7 +13,7 @@ Regardless, the following sections will provide information on how to add a new 
 
 ## Adding the Device Name to the Database ##
 
-This is the simplest instruction and basically requires you to obtain the Manufacturer ID, Product type and Product ID.
+This is the simplest instruction and basically requires you to obtain the Manufacturer ID, Product type and Product ID.  These values can be found in the device manual, or the [Z-Wave Alliance Product Database](http://products.z-wavealliance.org/).  You can verify that the values match what OpenZWave sees by comparing the ones you find to the values in the `zwcfg_*.xml` config file.
 
   * **Manufacturer ID** - first, check if the Manufacturer is already defined in the manufacturer\_specific.xml file. This would indicate that we already have added that manufacturer to the database, and thus nothing else is required. We try to keep the file organised alphabetically by Manufacturer, so just scrolling through should reveal it quick.
 
@@ -23,35 +23,29 @@ This is the simplest instruction and basically requires you to obtain the Manufa
      ...
  </Manufacturer>
 ```
- If the manufacturer does not exist, please try to find the manufacturer ID. This can either be present in the device documentation, the [Z-Wave Alliance Product Database](http://products.z-wavealliance.org/) or the zwcfg`_*`.xml config file.
+ If the manufacturer does not exist, create a new entry for that manufacturer as shown above.
 
-  * **Product Type and Product ID** - This two numbers help identify the actual product. Again, this information can be found usually in the device manual, [Z-Wave Alliance Product Database](http://products.z-wavealliance.org/) and the zwcfg file.
+  * **Product Type and Product ID** - These two numbers identify the specific product.
  A Basic Product Entry looks like this:
 ```
  <Product type="4349" id="3130" name="ZCS101 Serial Interface"/>
 ```
 
- When specifying the name, please use the use the following format:
+ Specify `name` with the format `"<Product Code> <Product Description>"`.
 
- _<Manufacturer Product Code> <Manufacturer Product Description>_
-
- The Product Code is usually something that the manufacturer uses to identify the device, in the example above, ACT use ZCS101 as the product code. They also refer to the device as a "Serial Interface".
+ The **Product Code** is value defined by the manufacturer to identify the device (e.g. the model number).  The **Product Description** is a _short_ description of the product used by the manufacturer.  In the example above, ACT use ZCS101 as the product code, and they describe the device as a "Serial Interface".
 
  Please try to keep the entry as short as possible, as longer entries will not format so well on application/gui screens. Also, we currently only accept English entries.
 
- So, if you had a new device (Say a ABC001 Z-Wave Widget) Aeon Labs, with a Manufacturer ID of 0086, Product Type of 1234 and Product ID of 4567, you would add the following to the Manufacturer\_specific.xml file in the Aeon Labs Section:
-```
- <Product type="1234" id="4578" name="ABC001 Z-Wave Widget"/>
-```
-
- if the manufacturer didn't exist in the file, the entry would be:
+ So, if you had a new device (Say a ABC001 Z-Wave Widget) Aeon Labs, with a Manufacturer ID of 0086, Product Type of 12AB and Product ID of 45EF, you would add the following to the `manufacturer_specific.xml` file in the Aeon Labs Section:
 ```
  <Manufacturer id="0086" name="Aeon Labs">
-    <Product type="1234" id="4578" name="ABC001 Z-Wave Widget"/>
+    <Product type="12AB" id="45EF" name="ABC001 Z-Wave Widget"/>
  </Manufacturer>
 ```
+Remember to add the product to the existing Manufacturer section if one already exists.
 
-  * **NOTE:** The manufacturer ID, Product Type and Product ID are entered as Hexadecimal values, so please ensure you do the right conversion if the documentation provides them as decimal.
+  * **NOTE:** The manufacturer ID, Product Type and Product ID are entered as hexadecimal values, so please ensure you do the right conversion if the documentation provides them as decimal.
 
 ## Adding Configuration Variables to the Database ##
 
