@@ -41,7 +41,7 @@ BitSet ValueID is a new ValueID to represent (mainly) configuration variables wh
 
 For Example, a configuration option from a vendor lists the following:
 
-![](C:\Users\justi\Desktop\Release Notes\Images\BitSet Example.PNG)
+![](https://user-images.githubusercontent.com/842308/56489322-f32b5c80-6513-11e9-943e-25f1e440724d.PNG)
 
 In the above example, with BitSet, each bit is accessible individually and includes labels and help text associated with it. 
 
