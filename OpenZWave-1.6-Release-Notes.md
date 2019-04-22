@@ -1,3 +1,7 @@
+# DRAFT
+This is a WIP document in preparation for 1.6 Release
+***
+
 This document aims to assist Developers with updating their application to the latest version of OZW (1.6 at the time of writing). 
 
 This is a long overdue release, with several major new enhancements, lots of work on core OZW code and of course bug fixes. Basic functionality is retained with 1.4 meaning that application does not necessary have to update code to use 1.6, but several features would not be available to the end user. 
@@ -26,6 +30,7 @@ This quick summary of the new features include:
 * Updated ThermostatSetPoint CC to Version 3 - #1385
 * Updated BinarySwitch CC to Version 2 - #1314
 * Updated Device Config Format to incorporate Revision and MetaData Information
+* Refresh Values in specific CommandClasses when a device wakes up. Useful for refreshing the Battery Level on devices that don't periodically report. 
 
 
 
@@ -132,6 +137,11 @@ A large number of CommandClasses have seen updates, and several new CommandClass
 	* BarrierOperator CommandClass - Controlling Barriers. 
 	* ManufacturerProprietary CommandClass - Currently implemented only for Fibaro Venetian Blind Controller. 
 	* The Security (S0) CommandClass has seen several bug fixes and improvements over the 1.4 branch. 
+
+### Refresh Dynamic ValueID's upon Wakeup
+For Battery powered (sleeping) devices, its often needed to refresh certain values when the device wakes up. OZW can now query for updated dynamic values for each CommandClass when a device wakes up, ensuring that ValueID's are the most recent. This is useful for example with the Battery CommandClass. Not all devices will send a period Battery Level to the Controller, so this can refresh that Value when the device wakes up. 
+
+Requires adding "refreshonwakeup=true" to each commandclass of the device you wish to refresh in the device config database. 
 
 ### Associations
 
