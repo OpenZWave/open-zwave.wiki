@@ -1,5 +1,3 @@
-# OpenZWave 1.6 Release Notes
-
 This document aims to assist Developers with updating their application to the latest version of OZW (1.6 at the time of writing). 
 
 This is a long overdue release, with several major new enhancements, lots of work on core OZW code and of course bug fixes. Basic functionality is retained with 1.4 meaning that application does not necessary have to update code to use 1.6, but several features would not be available to the end user. 
