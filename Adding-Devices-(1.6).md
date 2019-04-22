@@ -18,9 +18,23 @@ When OZW runs in this mode, the following applies:
 
 Regardless, the following sections will provide information on how to add a new device to the manufacturer\_specific.xml file and in the case of point 2 & 3 above, how to create configuration files for that device.
 
-## Adding the Device Name to the Database ##
+## Adding the Device to the Database ##
 
-This is the simplest instruction and basically requires you to obtain the Manufacturer ID, Product type and Product ID.  These values can be found in the device manual, or the [Z-Wave Alliance Product Database](http://products.z-wavealliance.org/).  You can verify that the values match what OpenZWave sees by comparing the ones you find to the values in the `zwcfg_*.xml` config file.
+The first thing to do is see if the Device already exists in our database, but for a different region. You can look at the manufacturer_specific.xml file or at http://www.openzwave.com/device-database/ to see if it exists. If it does, then the changes are simple:
+
+Navigate the the line in the manufacturer_specific.xml file that contains the product, and copy the line. Change the id and type fields to the same as your region, and leave everything else as is (including the path to the config file).
+
+The result should look like this:
+```
+ <Product type="4349" id="3130" name="ZCS101 Serial Interface" config="manufacturer/ZCS101.xml" />
+ <Product type="4350" id="3130" name="ZCS101 Serial Interface" config="manufacturer/ZCS101.xml" />
+```
+
+If the device does not exist in our device database, then we have a small perl script that can add the device if it exists in the [Z-Wave Alliance Product Database](http://products.z-wavealliance.org/). Please go to [using mergeallianceproduct script](http://.../) for instructions. 
+
+If the device does not exist on the Z-Wave Alliance Product Page, then please continue to follow these instructions. 
+
+This step requires you to obtain the Manufacturer ID, Product type and Product ID.  These values can be found in the device manual.  You can verify that the values match what OpenZWave sees by comparing the ones you find to the values in the `zwcfg_*.xml` config file.
 
   * **Manufacturer ID** - first, check if the Manufacturer is already defined in the manufacturer\_specific.xml file. This would indicate that we already have added that manufacturer to the database, and thus nothing else is required. We try to keep the file organised alphabetically by Manufacturer, so just scrolling through should reveal it quick.
 
