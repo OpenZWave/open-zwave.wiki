@@ -31,8 +31,7 @@ This quick summary of the new features include:
 * Updated BinarySwitch CC to Version 2 - #1314
 * Updated Device Config Format to incorporate Revision and MetaData Information
 * Refresh Values in specific CommandClasses when a device wakes up. Useful for refreshing the Battery Level on devices that don't periodically report. 
-
-
+* Depreciated the old dotNet wrapper that was included in the OZW source. The new dotNet wrapper is maintained by @dotMorten at https://github.com/OpenZWave/openzwave-dotnet-uwp
 
 ## Developer Related Changes
 
@@ -216,6 +215,12 @@ Additionally, there is no way to check the success, nor receive a reply. The fol
   
 
 ### Depreciated Features/Methods
+
+#### dotNet Wrapper
+
+We have removed the old dotNet wrapper that was included with the OZW source. A new, better wrapper is maintained by @dotMorton at https://github.com/OpenZWave/openzwave-dotnet-uwp
+
+You should migrate your applications to that wrapper instead as that is actively maintained. 
 
 #### Node Based Commands:
 
