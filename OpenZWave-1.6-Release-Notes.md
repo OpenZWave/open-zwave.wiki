@@ -32,6 +32,7 @@ This quick summary of the new features include:
 * Updated Device Config Format to incorporate Revision and MetaData Information
 * Refresh Values in specific CommandClasses when a device wakes up. Useful for refreshing the Battery Level on devices that don't periodically report. 
 * Depreciated the old dotNet wrapper that was included in the OZW source. The new dotNet wrapper is maintained by @dotMorten at https://github.com/OpenZWave/openzwave-dotnet-uwp
+* Manager::WriteConfig is depreciated. OZW will automatically save the cache as each node reaches a QueryStage_Complete phase.
 
 ## Developer Related Changes
 
@@ -212,15 +213,17 @@ Additionally, there is no way to check the success, nor receive a reply. The fol
 
 * Added the Path the the Serial Port in Notifications as well.
 
-  
-
-### Depreciated Features/Methods
+### Deprecated Features/Methods
 
 #### dotNet Wrapper
 
 We have removed the old dotNet wrapper that was included with the OZW source. A new, better wrapper is maintained by @dotMorton at https://github.com/OpenZWave/openzwave-dotnet-uwp
 
 You should migrate your applications to that wrapper instead as that is actively maintained. 
+
+#### Manager::WriteConfig and zwcfg_*.xml rename. 
+
+This function has been depreciated. This name was confusing, as it was actually just saving a cache of the Z-Wave Network to a file. OZW now automatically saves the cache as each node reaches QueryStage_Complete, and the file name has been updated to ozwcache_*.xml to indicate it a cache file, and not a configuration file. 
 
 #### Node Based Commands:
 
@@ -263,7 +266,7 @@ OpenZWave included a Class that allowed the application to create very basic sce
 - Manager::SceneExists
 - Manager::ActivateScene
 
-### Future Depreciated Plans
+### Future Deprecated Plans
 
 The Developers also plan to depreciate several features that have not seen much adoption or attention. This includes the following:
 
