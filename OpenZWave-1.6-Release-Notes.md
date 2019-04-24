@@ -33,6 +33,7 @@ This quick summary of the new features include:
 * Refresh Values in specific CommandClasses when a device wakes up. Useful for refreshing the Battery Level on devices that don't periodically report. 
 * Depreciated the old dotNet wrapper that was included in the OZW source. The new dotNet wrapper is maintained by @dotMorten at https://github.com/OpenZWave/openzwave-dotnet-uwp
 * Manager::WriteConfig is depreciated. OZW will automatically save the cache as each node reaches a QueryStage_Complete phase.
+* It is now possible to assign labels to Instances, to easily identify what a instances function is. The Instance Label is preprended to all ValueLabels by default as well. If not Instance Labels are defined in a config file for a device, it defaults to "Instance X"
 
 ## Developer Related Changes
 
@@ -142,6 +143,15 @@ A large number of CommandClasses have seen updates, and several new CommandClass
 For Battery powered (sleeping) devices, its often needed to refresh certain values when the device wakes up. OZW can now query for updated dynamic values for each CommandClass when a device wakes up, ensuring that ValueID's are the most recent. This is useful for example with the Battery CommandClass. Not all devices will send a period Battery Level to the Controller, so this can refresh that Value when the device wakes up. 
 
 Requires adding "refreshonwakeup=true" to each commandclass of the device you wish to refresh in the device config database. 
+
+### Instance Labels
+
+Device Config Files can now specify Labels to be assigned to Instances. This can assist users to identify the function of each instance (or say, distinguish between each switch in a 4-way Switch). Instance Labels are now prepended to the strings returned by Manager::GetValueLabel by default. (can be disabled by setting "IncludeInstanceLabel" in the Options Class (or options.xml)
+
+Some New methods have also been introduced to the Manager Class to assist applications:
+Manager::GetInstanceLabel( ValueID const &_id);
+Manager::GetInstanceLabel(uint32 const _homeId, uint8 const _node, uint8 const _cc, uint8 const _instance);
+
 
 ### Associations
 
