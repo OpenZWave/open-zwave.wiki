@@ -34,6 +34,8 @@ This quick summary of the new features include:
 * Depreciated the old dotNet wrapper that was included in the OZW source. The new dotNet wrapper is maintained by @dotMorten at https://github.com/OpenZWave/openzwave-dotnet-uwp
 * Manager::WriteConfig is depreciated. OZW will automatically save the cache as each node reaches a QueryStage_Complete phase.
 * It is now possible to assign labels to Instances, to easily identify what a instances function is. The Instance Label is preprended to all ValueLabels by default as well. If not Instance Labels are defined in a config file for a device, it defaults to "Instance X"
+* Exceptions are enabled in OZW now. This is to allow us to bubble errors upto the application from deep inside OZW. 
+* 
 
 ## Developer Related Changes
 
@@ -172,7 +174,7 @@ The Device Database now can contain a large amount of MetaData about a device. M
 
 as well a several other fields. Much of this information for existing devices has been sourced for the the Z-Wave Alliance Product Database. 
 
-Applications can use the Manager::GetMetaData method with the associated Node::MetaDataFields enum to retrieve specific metadata about a device as a string
+Applications can use the Manager::GetMetaData method and Manager::GetChangeLog method with the associated Node::MetaDataFields enum to retrieve specific metadata about a device as a string
 
 ### Config File Revision Management
 
@@ -202,12 +204,16 @@ The details of revisions of device config files is also available as a ValueInt'
 Additionally the following options have been added (via the Options.xml or Options Class)
 
 	* AutoUpdateConfigFile - Bool - If we should automatically download latest version of config files if we detect they are out of date. 
- * ReloadAfterUpdate - "NEVER/IMMEDIATE/AWAKE" - If the node should be reloaded after updating the config file. Recommended is AWAKE. 
+        * ReloadAfterUpdate - "NEVER/IMMEDIATE/AWAKE" - If the node should be reloaded after updating the config file. Recommended is AWAKE. 
    	* AWAKE - Only reload nodes that are not sleeping devices (eg mains powered)
    	* IMMEDIATE - Reload all nodes. Note, Sleeping Devices will then not fully reinitialize till their wakeup time comes
    	* NEVER - Do not reload. The Application needs to call Manager::RefreshNodeInfo to apply the new configuration to the device 
 
 Note - We do plan to switch this to HTTPS in a future version of OZW. The decision to not do that now was due to the fact that a dependency on a SSL Library would become required. 
+
+### C++ Exceptions
+OZW now makes use of Exceptions in 1.6. What this means that wrappers and applications need to wrap all calls to OZW in Try...Catch Blocks (eg, any Manager.h method). Uncaught exceptions usually terminate the application. 
+
 
 ### Sending Raw Packets (#1710)
 
