@@ -224,6 +224,9 @@ Additionally, there is no way to check the success, nor receive a reply. The fol
 * Manager::SendRawData
 
 ### Notifications
+* New Notification Types - Type_NodeReset, Type_UserAlerts, Type_ManufacturerSpecificDBReady have been added. 
+
+* For UserAlerts - these are typically alerts that should be displayed to the user - Refer to [OpenZWave::Notification::UserAlertNofification](http://openzwave.com/dev/classOpenZWave_1_1Notification.html#a3c17270120752646f48a18e5cebacaf7) for a list of possible alerts.
 
 * Added the ControllerCommand that triggered the Notification (#1138) See Notification::GetCommand
 
