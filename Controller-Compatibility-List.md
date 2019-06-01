@@ -1,3 +1,5 @@
+Outdated - This page needs updating. - Most USB Based Z-Wave Controller Sticks will work with OZW.
+
 A list of working controllers used with OpenZwave:
 
 | **Manufacture** | **Connection Type** | **Speed reported** | **Comment** |
