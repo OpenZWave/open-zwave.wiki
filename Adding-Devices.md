@@ -1,10 +1,6 @@
-# DRAFT
-
-This is a Draft Document. 
-
-------
-
 # Introduction
+
+This documentation is for 1.6 Version of OZW. If you are looking for the instructions for 1.4 Version, please use this [page](https://github.com/OpenZWave/open-zwave/wiki/Adding-Devices-(1.4---Old-Version)) instead
 
 All the devices that are present in the OpenZWave Device Database are community contributed, meaning we rely on users to send patches to us to add the device. We receive on average 2-3 requests for new devices each week. If we were to spend out limited time researching and adding devices, then OZW would not improve as far as code and bug fixes go. Also bear in mind that the OZW developers do not have every single Z-Wave device on the market, nor do we have access to them. (Donations are always welcome though!).
 
@@ -221,6 +217,26 @@ If you are updated a configuration file to fix a bug, or add additional regions 
 
 Note - The Revision Number in the Entry must point to the latest version of the Config file. If you are creating a new config file, the revision number will be 1, if you are updating a config file, you would increment the Revision Number in the "Product" block above and add a entry for the new revision in the Changelog Block
 
+##### Product Pictures
+
+The OZW database includes small pictures of each device to aid GUI applications display pictures of the devices. The images are stored in config/images/<vendor>/<device>.xml
+
+When submitting new devices, please include a picture of the device. Often the pictures from the http://products.z-wavealliance.com/ site are acceptable. 
+
+The Image's we are accept are:
+
+- Maximum Size is 200x200px. If you have to scale them, please maintain any aspect ratios.
+  - If your original picture is less than 200x200, please ensure it looks acceptable when scaled up.
+- PNG format. 
+
+You may use the [tools/imagedownload.pl](https://raw.githubusercontent.com/OpenZWave/open-zwave/master/tools/imagedownload.pl) script to download and resize the images for you:
+
+```bash
+tools/imagedownload.pl https://products.z-wavealliance.org/ProductImages/Index?productName=ZC10-19056468
+```
+
+The image will be saved as productimage.png and you just need to copy it into the images/<vendor>/ directory and reference it in the ProductPic entry for MetaData above. 
+
 #### Creating Configuration Variables
 
 In Z-Wave, there are several different types of variables that can be added. At the most basic level, its either integer or list based. The following section will describe in more detail the different types, and some guidance on using them.
@@ -429,7 +445,7 @@ Some additional options you can specify in a Value Block:
 
 #### Association Groups
 
- Association groups are a fundamental part of Z-Wave that allow automatic reporting of state changes back to OZW, or to allow one device to control another device. A proper understanding of Association Groups is a good idea (but outside the scope of this document). In essence, a device will usually have at least one association group. When the state changes on that device, it sends a "Report" message to all nodes listed in the relevant Association Group.
+Association groups are a fundamental part of Z-Wave that allow automatic reporting of state changes back to OZW, or to allow one device to control another device. A proper understanding of Association Groups is a good idea (but outside the scope of this document). In essence, a device will usually have at least one association group. When the state changes on that device, it sends a "Report" message to all nodes listed in the relevant Association Group.
 
  The Configuration File allows you to specify:
 
@@ -462,9 +478,13 @@ An Example is below:
 
 ### Fixing Device Incompatibilities/Bugs
 
- In some cases, some devices have firmware bugs, or the manufacturer has implemented a feature in a "non-standard" way. Where possible, we have implemented workarounds for these issues and they sometimes need to be enabled for individual devices.
+In some cases, some devices have firmware bugs, or the manufacturer has implemented a feature in a "non-standard" way. Where possible, we have implemented workarounds for these issues and they sometimes need to be enabled for individual devices.
 
- In these cases, after creating a Device Configuration, but things do not appear to be working correctly, you can ask for help on the mailing list. Should we determine its a non-standard implementation, we will advise you what to add to the Config file to test.
+In these cases, after creating a Device Configuration, but things do not appear to be working correctly, you can ask for help on the mailing list. Should we determine its a non-standard implementation, we will advise you what to add to the Config file to test.
+
+You can also do some testing of your own if you are encountering strange behaviour on a device. Please refer to the [CommandClass Compatibility Flags](https://github.com/OpenZWave/open-zwave/wiki/CommandClass-Compatibility-Flags) page for more info. 
+
+
 
 ## Testing
 
