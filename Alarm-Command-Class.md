@@ -1,3 +1,5 @@
+OUTDATED - This page needs updating
+
 # Introduction
 The Alarm CommandClass is rather complex implementation. This page is intended as a guide for Developers on how to interact with devices that Support the Alarm CommandClass. This document covers the changes that were introduced in Version 1.6 of OZW. 
 
