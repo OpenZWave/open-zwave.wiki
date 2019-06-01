@@ -1,3 +1,5 @@
+OUTDATED - This page needs updating.
+
 # Style #
 
 Everyone has their own style when writing code - indentation, the use of whitespace and the positioning of braces can be contentious issues.
