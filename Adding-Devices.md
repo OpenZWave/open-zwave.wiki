@@ -14,6 +14,10 @@ When OZW runs in this mode, the following applies:
 
 Regardless, the following sections will provide information on how to add a new device to the manufacturer\_specific.xml file and in the case of point 2 & 3 above, how to create configuration files for that device.
 
+[TOC]
+
+
+
 ## Adding the Device to the Database
 
 The first thing to do is see if the Device already exists in our database, but for a different region. You can look at the manufacturer_specific.xml file or at http://www.openzwave.com/device-database/ to see if it exists. If it does, then the changes are simple:
