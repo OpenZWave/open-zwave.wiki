@@ -6,7 +6,7 @@ The options file allows you to fine tune the operation and logging of the Open-Z
 
 An Example options.xml file is below
 ```
-<Options xmlns='http://code.google.com/p/open-zwave/'>
+<Options xmlns='https://github.com/OpenZWave/open-zwave'>
   <Option name="logging" value="true" />
   <Option name="Associate" value="true" />
   <Option name="NotifyTransactions" value="false" />
