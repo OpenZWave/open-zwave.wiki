@@ -1,8 +1,6 @@
 # Introduction #
 
-The options file allows you to fine tune the operation and logging of the Open-ZWave library. The sections below specify the various options you can set.
-
-Please refer to the Configuration Page for more information on the various files Open-ZWave uses.
+The options file allows you to fine tune the operation and logging of the Open-ZWave library. The sections below specify the various options you can set in options.xml file located in the UserDirectory
 
 # options.xml #
 
@@ -45,6 +43,14 @@ The Various Options you can specify are:
 |EnableSIS|Bool|Automatically become a SUC if there is No SUC on the network|
 |AssumeAwake|Bool|Assume Devices that support the Wakeup Class are awake when starting up OZW|
 |RefreshAllUserCodes|Bool|Should we refresh all UserCodes in the UserCode CC when we start up |
+|SecurityStrategy|String|Alters how OZW determines when to Encrypt Messages to certain CommandClasses. Options are: "ESSENTIAL" - Those CommandClasses that MUST be encrypted. "SUPPORTED" is any CommandClass advertisied in the SecureNIF frame, and "CUSTOM" - A list of CommandClasses specified in the "CustomSecureCC" option |
+|CustomSecureCC|Integer|A comma Separated list of CommmandClasses we should encrypt if SecurityStrategy is set to CUSTOM|
+|EnforceSecureReception|bool|If a CommandClass is Marked as Secure, *ONLY* process encrypted messages received from it. Ignore any Plain text messages|
+|AutoUpdateConfigFile|bool|If OZW detects a newer Config file for a device is available, automatically download that new Config File
+|ReloadAfterUpdate|string|After Downloading a new config file, the Strategy to reload the device (so the new Config File will take effect). Options are "AWAKE" - Only devices that currently awake (default), "NEVER" - Never Reload a device. The user needs to initiate a RefreshNode command to reload. "IMMEDIATE" - Regardless of device status, (Awake, Sleeping), Reload the Config File|
+|Language|string|The Default Language to use in OZW|
+|IncludeInstanceLabel|string|if OZW should automatically include the Instance Name in ValueID Labels|
+|ThreadTerminateTimeout|Integer|Windows RT Only - How long to wait before terminating Threads|
 
 
 
