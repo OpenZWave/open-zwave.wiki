@@ -75,3 +75,31 @@ Please Find below the CommandClasses and Available Flags
 - **EndPointHint**
   - Byte - Max 255
   - Some devices incorrectly advertise the number of Endpoints they support. This overrides that value.
+
+## ThermostatSetpoint CommandClass
+
+- **Base**
+  - Byte - Max of 255
+  - Some Devices use a 0 based index to represent the Valid Modes, while some use a 1 based index. If your modes are "off by 1" then set this to 1
+- **AltTypeInterpretation**
+  - Bool - True/False
+  - Some devices incorrectly sent updates based on a Binary Encoding rather than a Integer Encoding. This works around this problem
+
+## UserCode CommandClass
+
+- **ExposeRawUserCodes**
+  - Bool - True/False
+  - Some devices encode the UserCode as a array of Binary Digits, where as the Specification requires a ASCII encoding. If the UserCodes exposed as a String in this class are garbled, then enable this option to also expose a ValueRaw for each UserCode that has a Raw representation of the UserCode
+
+## Version CommandClass
+
+- **ClassGetVersionSupported**
+  - Bool - True/False
+  - Some devices have a buggy Version CommandClass. This flag stops OZW from querying the device on the versions of the CommandClass it supports. The versions must then be manually specified in the device Config File.
+
+## Wakeup CommandClass
+
+- **DelayNoMoreInfo**
+  - Integer
+  - Delay the Command to put a device back to sleep when we have no other commands to communicate with it. This can help with devices that are slow to respond to certain commands. 
+
