@@ -161,23 +161,25 @@ The MetaData Block looks like:
 2    <MetaDataItem name="Name">...</MetaDataItem>
 3    <MetaDataItem name="Description">...</MetaDataItem>
 4    <MetaDataItem name="OzwInfoPage">http://www.openzwave.com/device-database/XXXX:YYYY:ZZZZ</MetaDataItem>
-5    <MetaDataItem name="ProductPic">...</MetaDataItem>
-6    <MetaDataItem name="ProductManual">...</MetaDataItem>
-7    <MetaDataItem name="WakeupDescription">...</MetaDataItem>
-8    <MetaDataItem name="InclusionDescription">...</MetaDataItem>
-9    <MetaDataItem name="ExclusionDescription">...</MetaDataItem>
-10   <MetaDataItem name="ResetDescription">...</MetaDataItem>
-11   <MetaDataItem id="XXXX" name="ZWProductPage" type="XXXX">...</MetaDataItem>
-12   <MetaDataItem id="YYYY" name="ZWProductPage" type="YYYY">...</MetaDataItem>
-13   <MetaDataItem id="XXXX" name="FrequencyName" type="XXXX">...</MetaDataItem>
-14   <MetaDataItem id="YYYY" name="FrequencyName" type="YYYY">...</MetaDataItem>
-15   <MetaDataItem id="XXXX" name="Identifier" type="XXXX">...</MetaDataItem>
-16   <MetaDataItem id="YYYY" name="Identifier" type="YYYY">...</MetaDataItem>
-17   <ChangeLog>
-18     <Entry author="XXXXX - joe@gmail.com" date="01 May 2019" revision="1">...</Entry>
-19     <Entry author="XXXXX - joe@gmail.com" date="08 May 2019" revision="2">...</Entry>
-20   </ChangeLog>
-21 </MetaData>
+5    <MetaDataItem name="ProductPage">...</MetaDataItem>
+6    <MetaDataItem name="ProductSupport">...</MetaDataItem>
+7    <MetaDataItem name="ProductPic">...</MetaDataItem>
+8    <MetaDataItem name="ProductManual">...</MetaDataItem>
+9    <MetaDataItem name="WakeupDescription">...</MetaDataItem>
+10   <MetaDataItem name="InclusionDescription">...</MetaDataItem>
+11   <MetaDataItem name="ExclusionDescription">...</MetaDataItem>
+12   <MetaDataItem name="ResetDescription">...</MetaDataItem>
+13   <MetaDataItem id="XXXX" name="ZWProductPage" type="XXXX">...</MetaDataItem>
+14   <MetaDataItem id="YYYY" name="ZWProductPage" type="YYYY">...</MetaDataItem>
+15   <MetaDataItem id="XXXX" name="FrequencyName" type="XXXX">...</MetaDataItem>
+16   <MetaDataItem id="YYYY" name="FrequencyName" type="YYYY">...</MetaDataItem>
+17   <MetaDataItem id="XXXX" name="Identifier" type="XXXX">...</MetaDataItem>
+18   <MetaDataItem id="YYYY" name="Identifier" type="YYYY">...</MetaDataItem>
+19   <ChangeLog>
+20     <Entry author="XXXXX - joe@gmail.com" date="01 May 2019" revision="1">...</Entry>
+21     <Entry author="XXXXX - joe@gmail.com" date="08 May 2019" revision="2">...</Entry>
+22   </ChangeLog>
+23 </MetaData>
 ```
 
 Description:
@@ -187,17 +189,19 @@ Description:
 - Line 3 - A Description of the Device. Can be copied from the vendors website or product manual.
 - Line 4 - A Link the the OpenZWave Website for this product. You should update XXXX with the Manufacturer ID, YYYY with the Product ID and ZZZZ with the Product Type
   - If this is a initial configuration file you are creating, just pick the ID and Type for the product you are using. If you are update the config file, please do not change this (so that the same device for different regions all point to a single page)
-- Line 5 - the pathname from the config folder to the Product Picture. See Below for more info.
-- Line 6 - A weblink to the Product Manual. Either hosted on the vendors website, or the https://products.z-wavealliance.org/ site
-- Line 7 - A short description on how to wake up the device. Can usually be found in the product manual
-- Line 8 - A short description on how to include this device in a Z-Wave Network.
-- Line 9 - A short description on how to exclude this device from a Z-Wave Network
-- Line 10 - A short description on how to factory reset this device.
-- Lines 11 to 16 allow us to specify information for devices from different regions. If you are creating this config for the first time, you should duplicate each entry with the Product Type and Product ID for that specific device and of course the region specific information.
-- Line 11/12 - A Link to the https://products.z-wavealliance.org/ page for this device, specific to the region that the Type/ID represent. (the same device can have different entries on the alliance page depending upon the regions it has been certified for)
-- Line 13/14 - The Frequency/Region this device is configured for. Please see the table below for allowed values.
-- Line 15/16 - The Product Code/Identifier/Part Number a vendor might assign for the device. (may be unique for each region, or the same for all regions)
-- Line 17 to Line 20 - ChangeLog Entries. See below.  
+- Line 5 - A Link to the Product Page on the Vendors Website
+- Line 6 - A Link to the Product Support page on the Vendors Website
+- Line 7 - the pathname from the config folder to the Product Picture. See Below for more info.
+- Line 8 - A weblink to the Product Manual. Either hosted on the vendors website, or the https://products.z-wavealliance.org/ site
+- Line 9 - A short description on how to wake up the device. Can usually be found in the product manual
+- Line 10 - A short description on how to include this device in a Z-Wave Network.
+- Line 11 - A short description on how to exclude this device from a Z-Wave Network
+- Line 12 - A short description on how to factory reset this device.
+- Lines 13 to 18 allow us to specify information for devices from different regions. If you are creating this config for the first time, you should duplicate each entry with the Product Type and Product ID for that specific device and of course the region specific information.
+- Line 13/14 - A Link to the https://products.z-wavealliance.org/ page for this device, specific to the region that the Type/ID represent. (the same device can have different entries on the alliance page depending upon the regions it has been certified for)
+- Line 15/16 - The Frequency/Region this device is configured for. Please see the table below for allowed values.
+- Line 17/18 - The Product Code/Identifier/Part Number a vendor might assign for the device. (may be unique for each region, or the same for all regions)
+- Line 19 to Line 22 - ChangeLog Entries. See below.  
 
 Most of this information can be found on the https://products.z-wavealliance.org/ website for certified devices, but in some cases, you may need to find the information elsewhere, such as the Vendors website or support contacts.
 
