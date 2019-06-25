@@ -8,13 +8,14 @@ These Compatibility Flags apply to individual CommandClasses, and thus, are only
 <CommandClass id="XXX">
   <Compatability>
     <FLAG>value</FLAG>
+    <FLAG index="number">value</FLAG>
   </Compatibility>
 </CommandClass>
 ```
+The First FLAG entry is for Single Values.
+The Second FLAG entry with the index attribute can be used as a Array of Option. What the index value represents is specified in the sections below for Flags that are specified as Arrays
 
 Please Find below the CommandClasses and Available Flags
-
-
 
 ## All CommandClasses
 
@@ -36,6 +37,12 @@ Please Find below the CommandClasses and Available Flags
 - **RefreshOnWakeUp**
   - Bool, True/False Values only
   - For Battery Powered Devices, forces OpenZWave to refresh all dynamic values for this CommandClass when the device sends a Wakeup Packet. This is useful for devices that don't report sensor values, or for Battery Levels. Before using this Compatibility Flag, please check the device configuration to ensure that the Values you want to refresh cannot be specified by a Device Configuration Param.
+- **VerifyChanged**
+  - Array Flag
+  - Bool True/False Values Only
+  - index Param - Index Number of the ValueID to Verify Changes from
+  - For Some devices that use SwitchMultiLevel - They often will report a "instant" value right after making a change, rather than report the final value. This can mean that OZW does not update the Actual Level that the device might be moving towards. With this option, it forces OZW to continue to refresh the value on the device till 2 consecutive GET messages return the same value. (indicating its reached its final state). 
+
 
 ## Basic CommandClass
 
@@ -75,6 +82,11 @@ Please Find below the CommandClasses and Available Flags
 - **EndPointHint**
   - Byte - Max 255
   - Some devices incorrectly advertise the number of Endpoints they support. This overrides that value.
+- **RemoveCC**
+  - Array Flag
+  - Bool = True/False Only
+  - Index represents the CommandClass ID to remove
+  - Remove a CommandClass that might be incorrectly advertised on a Endpoint
 
 ## ThermostatSetpoint CommandClass
 
