@@ -88,6 +88,16 @@ Please Find below the CommandClasses and Available Flags
   - Index represents the CommandClass ID to remove
   - Remove a CommandClass that might be incorrectly advertised on a Endpoint
 
+## Notification CommanClass
+- **EnableNotificationClear**
+  - Bool
+  - Default - True
+  - For Devices that implement the Notification CC less than Version 8, we will automatically reset the Notification Event after a user specified timeout. This option disables that timeout.
+- **EnableV1AlarmTypes**
+  - Bool
+  - Default - false
+  - Some Devices still send relevant information via the Version 1 Fields of this CommandClass rather than by the predefined Events. Set this to true to enable OZW to expose the Version 1 Fields. 
+
 ## ThermostatSetpoint CommandClass
 
 - **Base**
